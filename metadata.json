@@ -1,0 +1,6 @@
+{
+  "name": "fileinv",
+  "description": "Multithreaded Go CLI tool for inventorying directory metadata and fast partial/full checksums into SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
